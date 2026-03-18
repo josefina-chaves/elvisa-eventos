@@ -1,5 +1,5 @@
-import Navbar from "../components/navbar";
-import Hero from "../components/hero";
+import Navbar from "../components/navegacion";
+import Hero from "../components/principal";
 import TicketSection from "../components/ticketsection";
 import ContactForm from "../components/contactform";
 
