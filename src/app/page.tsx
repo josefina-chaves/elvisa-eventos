@@ -1,7 +1,7 @@
-import Navbar from "../components/navegacion";
-import Hero from "../components/principal";
-import TicketSection from "../components/ticketsection";
-import ContactForm from "../components/contactform";
+import Navbar from "../components/nav-elvisa";
+import Hero from "../components/hero-elvisa";
+import TicketSection from "../components/tickets-elvisa";
+import ContactForm from "../components/form-elvisa";
 
 export default function Home() {
   return (
